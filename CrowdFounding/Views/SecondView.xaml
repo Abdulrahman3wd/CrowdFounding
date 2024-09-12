@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="CrowdFounding.Views.SecondView"
+             Title="Dashboard"
+             Shell.NavBarIsVisible="False"
+             BackgroundColor="{StaticResource Primary}">
+    
+    
+    <Border BackgroundColor="White" StrokeThickness="0">
+        
+        
+        <Border.StrokeShape>
+            <RoundRectangle CornerRadius="0,0,60,60" />
+        </Border.StrokeShape>
+
+        <Grid RowDefinitions="Auto , * ,Auto ,Auto,Auto">
+            <Grid ColumnDefinitions="Auto,Auto"
+                  Margin="20" WidthRequest="200" HorizontalOptions="Start">
+                <Picker FontSize="15" FontFamily="MontserratSemiBold" TextColor="Gray">
+                    <Picker.Items>
+                        <x:String >PROJECTS</x:String>
+                    </Picker.Items>
+                </Picker>
+                <Image Grid.Column="1" Source="down.png" WidthRequest="20" HeightRequest="20"/>
+            </Grid>
+            
+        </Grid>
+        
+        
+        
+    </Border>
+    
+    
+    
+    
+   
+</ContentPage>
