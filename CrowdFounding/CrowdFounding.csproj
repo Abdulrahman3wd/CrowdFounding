@@ -67,6 +67,7 @@
 	  <None Remove="Resources\Images\home.png" />
 	  <None Remove="Resources\Images\instagram.png" />
 	  <None Remove="Resources\Images\lightbulb.png" />
+	  <None Remove="Resources\Images\loupe.png" />
 	  <None Remove="Resources\Images\settings.png" />
 	  <None Remove="Resources\Images\twitter.png" />
 	</ItemGroup>

@@ -14,7 +14,8 @@
             <RoundRectangle CornerRadius="0,0,60,60" />
         </Border.StrokeShape>
 
-        <Grid RowDefinitions="Auto , * ,Auto ,Auto,Auto">
+        <Grid RowDefinitions="Auto , Auto ,Auto ,Auto,Auto">
+            
             <Grid ColumnDefinitions="Auto,Auto"
                   Margin="20" WidthRequest="200" HorizontalOptions="Start">
                 <Picker FontSize="15" FontFamily="MontserratSemiBold" TextColor="Gray">
@@ -24,8 +25,22 @@
                 </Picker>
                 <Image Grid.Column="1" Source="down.png" WidthRequest="20" HeightRequest="20"/>
             </Grid>
-            
+            <Border Grid.Row="1" HeightRequest="50" 
+                    Stroke="Gray" StrokeThickness="1.5"
+                    Margin="20">
+                <Border.StrokeShape>
+                    <RoundRectangle CornerRadius="10"/>
+                </Border.StrokeShape>
+                <Grid ColumnDefinitions="* , Auto , Auto">
+                    <Entry/>
+                    <Image Source="loupe.png"/>
+                </Grid>
+            </Border>
+
         </Grid>
+        
+        
+        
         
         
         

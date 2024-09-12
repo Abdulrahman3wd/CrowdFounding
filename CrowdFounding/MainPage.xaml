@@ -46,7 +46,7 @@
         </VerticalStackLayout>
 
         <Border Grid.Row="2" BackgroundColor="{StaticResource Primary}" HeightRequest="180"
-                Stroke="{StaticResource Primary} " StrokeThickness="1" Margin="1" >
+                Stroke="{StaticResource Primary} " StrokeThickness="1" Margin="1,0,0,0" >
             <Border.StrokeShape>
                 <RoundRectangle CornerRadius="55,55,0,0"/>
 

@@ -1,4 +1,5 @@
 ﻿using Microsoft.Extensions.Logging;
+using Microsoft.Maui.Platform;
 
 namespace CrowdFounding
 {
@@ -6,6 +7,17 @@ namespace CrowdFounding
     {
         public static MauiApp CreateMauiApp()
         {
+#if ANDROID
+
+ Microsoft.Maui.Handlers.PickerHandler.Mapper.AppendToMapping("NoUnderline", (h, v) =>
+            {
+                h.PlatformView.BackgroundTintList= Android.Content.Res.ColorStateList.ValueOf(Colors.Transparent.ToPlatform());
+            });
+
+#endif
+
+
+
             var builder = MauiApp.CreateBuilder();
             builder
                 .UseMauiApp<App>()
