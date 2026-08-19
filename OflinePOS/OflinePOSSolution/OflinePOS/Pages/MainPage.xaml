@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="OflinePOS.Pages.MainPage">
+
+    <Grid ColumnDefinitions=".75*,.25*">
+
+        <Grid Grid.Column="0" RowDefinitions=" Auto , Auto , *">
+            
+               <Label Grid.Row="0" Text="Hello, User"/>
+                <Label Grid.Row="1" Text="Categories List"/>
+                <Label Grid.Row="2" Text="Menu Items List"/>
+
+        </Grid>
+
+        <Grid Grid.Column="1" BackgroundColor="{StaticResource LightSky}">
+            <Label Text="Current Order Items"/>
+        </Grid>
+        
+    </Grid>
+
+
+
+</ContentPage>

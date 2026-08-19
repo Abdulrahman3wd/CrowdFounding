@@ -1,0 +1,50 @@
+# =========================
+# Python Virtual Environment
+# =========================
+venv/
+.venv/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+
+# Environment Variables
+backend/.env
+.env
+
+# =========================
+# Backend Data
+# =========================
+backend/data/chroma_db/
+backend/data/hr_data.db
+
+
+# =========================
+# Angular / Node
+# =========================
+web_app/hr_agent-web/node_modules/
+web_app/hr_agent-web/dist/
+web_app/hr_agent-web/.angular/
+web_app/hr_agent-web/.cache/
+
+# Node Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+
+# =========================
+# IDE
+# =========================
+.vscode/
+.idea/
+*.suo
+*.user
+
+
+# =========================
+# OS
+# =========================
+.DS_Store
+Thumbs.db

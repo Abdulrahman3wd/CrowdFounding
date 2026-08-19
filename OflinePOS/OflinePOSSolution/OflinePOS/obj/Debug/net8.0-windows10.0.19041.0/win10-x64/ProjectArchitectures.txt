@@ -1,0 +1,1 @@
+D:\Projects\OflinePOS\OflinePOSSolution\OflinePOS\OflinePOS.csproj;x64
